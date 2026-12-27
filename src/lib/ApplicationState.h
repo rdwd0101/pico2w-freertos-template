@@ -1,6 +1,6 @@
 #pragma once
 
-namespace wifiheatmapdl {
+namespace application {
 
     enum ApplicationState {
         INITIALIZING = 0,

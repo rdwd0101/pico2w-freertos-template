@@ -12,7 +12,7 @@ target_link_libraries(${ProjectName}
     pico_stdlib 
     FreeRTOS-Kernel-Heap4 
     hardware_adc
-    wifiheatmapdl-pico-freertos-lib
+    pico2w-freertos-template-lib
     )
 
 pico_add_extra_outputs(${ProjectName})

@@ -1,11 +1,11 @@
 #include "ApplicationState.h"
 
-wifiheatmapdl::ApplicationStateHandler::ApplicationStateHandler() {}
+application::ApplicationStateHandler::ApplicationStateHandler() {}
 
-wifiheatmapdl::ApplicationState wifiheatmapdl::ApplicationStateHandler::getState() {
+application::ApplicationState application::ApplicationStateHandler::getState() {
     return _state;
 }
 
-void wifiheatmapdl::ApplicationStateHandler::setState(const ApplicationState &state) {
+void application::ApplicationStateHandler::setState(const ApplicationState &state) {
     _state = state;
 }

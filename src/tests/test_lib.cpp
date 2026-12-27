@@ -10,10 +10,10 @@ void tearDown(void) {
 }
 
 void test_applicationstatehandler_holds_value_correctly(void) {
-    wifiheatmapdl::ApplicationStateHandler state;
-    TEST_ASSERT_EQUAL(state.getState(), wifiheatmapdl::ApplicationState::INITIALIZING);
-    state.setState(wifiheatmapdl::ApplicationState::IDLE);
-    TEST_ASSERT_EQUAL(state.getState(), wifiheatmapdl::ApplicationState::IDLE);
+    application::ApplicationStateHandler state;
+    TEST_ASSERT_EQUAL(state.getState(), application::ApplicationState::INITIALIZING);
+    state.setState(application::ApplicationState::IDLE);
+    TEST_ASSERT_EQUAL(state.getState(), application::ApplicationState::IDLE);
 }
 
 int main(void) {

@@ -25,7 +25,7 @@ add_executable(test_parser
 )
 
 target_link_libraries(test_parser PRIVATE
-        wifiheatmapdl-pico-freertos-lib
+        pico2w-freertos-template-lib
         unity
 )
 
