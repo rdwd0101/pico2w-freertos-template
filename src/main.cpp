@@ -5,6 +5,8 @@
 #include "pico/cyw43_arch.h"
 #include "tusb.h"
 
+#include "lib/ApplicationState.h"
+
 void led_task(void* param)
 {
     printf("Do some work\n");

@@ -17,7 +17,7 @@ set(PICO_BOARD pico2_w CACHE STRING "Board type")
 cmake_minimum_required(VERSION 3.13)
 
 # Name project
-SET(ProjectName pico2w-freertos-template)
+SET(ProjectName wifiheatmapdl-pico-freertos)
 
 # Set any variables required for importing libraries
 SET(FREERTOS_KERNEL_PATH ${CMAKE_CURRENT_SOURCE_DIR}/FreeRTOS-Kernel)
